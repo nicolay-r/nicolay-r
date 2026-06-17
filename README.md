@@ -20,14 +20,17 @@
 
 ### The most recent
 
+* **16/06/2026:** 🇬🇧 Switched to Global Talent Visa UK
+* **28/05/2026:** 🇬🇧 [RaENG](https://raeng.org.uk/) advises the Home Office for endorsing on Global Talent route (Exceptional Promise)
 * **20/05/2026:** ✍️ Reviewer at [CIKM-2026](https://cikm2026.diag.uniroma1.it/) short-paper and demo track
 * **18/05/2026:** 🎽 Running [May 5](https://pooleac.co.uk/club-events/may-5/) @ Poole Athletics Club for the second time!
 * **16/03/2026:** 🧑‍💻 Our [Clinical Reasoning Workflow](https://github.com/nicolay-r/ArchEHR-QA-2026-Task-4-MedEvi-NS) took 10th position @ [ArchEHR-2026](https://www.codabench.org/competitions/13526/) / [LREC-2026](https://www.elra.info/lrec2026/)
-* **11/03/2026:** ✍️ Reviewer at [Dialogue-2026](https://dialogue-conf.org/dialogue-2026-information/)
-* **03/07/2026:** ✍️ Reviewer at [AIST-2026](https://aistconf.org/)
+
 
 </summary>
 
+* **11/03/2026:** ✍️ Reviewer at [Dialogue-2026](https://dialogue-conf.org/dialogue-2026-information/)
+* **03/07/2026:** ✍️ Reviewer at [AIST-2026](https://aistconf.org/)
 * **01/04/2026:** ✍️ Reviewer at [HealTAC-2026](https://healtac2026.github.io/)
 * **03/03/2026:** 🧑‍💻 Attending [SemEval-2026-Task-3](https://github.com/DimABSA/DimABSA2026) with submissions: [TongWu](https://github.com/tongwu17/SemEval-2026-Task3-Track-A) / [Harshal](https://github.com/harshalDharpure/SemEval-2026-Task3-VA-BERT)
 * **29/01/2026:** 🎤 Head to the [National HealthTech Series (Southampton)](https://hrc-surgical.nihr.ac.uk/event/national-healthtech-series-southampton/) 🇬🇧
