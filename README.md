@@ -20,7 +20,7 @@
 
 ### The most recent
 
-* **29/09/2025:** 💼 Joining the *Senior Program Committee* for [ACM-IUI-2027](https://iui.acm.org/2027/) as **Associate Chair (AC)** ✍️
+* **10/07/2026:** 💼 Joining the *Senior Program Committee* for [ACM-IUI-2027](https://iui.acm.org/2027/) as **Associate Chair (AC)** ✍️
 * **16/06/2026:** 🇬🇧 Switched to Global Talent Visa UK
 * **28/05/2026:** 🇬🇧 [RaENG](https://raeng.org.uk/) advises the Home Office for endorsing on Global Talent route (Exceptional Promise)
 * **20/05/2026:** ✍️ Reviewer at [CIKM-2026](https://cikm2026.diag.uniroma1.it/) short-paper and demo track
