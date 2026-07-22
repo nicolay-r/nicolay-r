@@ -25,7 +25,7 @@
 * **16/06/2026:** 🇬🇧 Switched to Global Talent Visa UK
 * **28/05/2026:** 🇬🇧 [RaENG](https://raeng.org.uk/) advises the Home Office for endorsing on Global Talent route (Exceptional Promise)
 * **20/05/2026:** ✍️ Reviewer at [CIKM-2026](https://cikm2026.diag.uniroma1.it/) short-paper and demo track
-* 
+
 </summary>
 
 * **18/05/2026:** 🎽 Running [May 5](https://pooleac.co.uk/club-events/may-5/) @ Poole Athletics Club for the second time!
