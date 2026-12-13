@@ -21,9 +21,9 @@
 ### The most recent
 
 * **10/02/2027:** 🎤 Guest Talk at [Newcastle University](https://www.ncl.ac.uk/) on role of AI / NLP in business
-* **24/11/2026:** 🎤 Visiting Meeting at the Oxford Centre for Magnetic Resonance (OCMR) for future
+* **24/11/2026:** 🎤 Visiting [Oxford Centre for Magnetic Resonance (OCMR)](https://maps.app.goo.gl/iPxiCz59GD6wFcbu7) to present future dev on integration NLP in MRI imaging
 * **15/10/2026:** 🎤 [Attending UK AI Health Symposium](https://aws-uk-ai-health-symposium.splashthat.com/) @ Hotel London Tower Bridge
-* **09/09/2026:** 🎤 Attending [AWS Public Sector AI Symposium London](https://aws.amazon.com/events/public-sector-ai-symposium-london/) for healtcare track
+* **09/09/2026:** 🎤 Attending [AWS Public Sector AI Symposium London](https://aws.amazon.com/events/public-sector-ai-symposium-london/) for healthcare track
 * **12/07/2026:** ✍️ Reviewer at FrontiersIn for work in field of Sentiment Analysis / IR / Emotion Extraction 
 
 </summary>
