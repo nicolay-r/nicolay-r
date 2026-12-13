@@ -20,14 +20,18 @@
 
 ### The most recent
 
+* **10/02/2027:** 🎤 Guest Talk at [Newcastle University](https://www.ncl.ac.uk/) on role of AI / NLP in business
+* **24/11/2026:** 🎤 Visiting Meeting at the Oxford Centre for Magnetic Resonance (OCMR) for future
+* **15/10/2026:** 🎤 [Attending UK AI Health Symposium](https://aws-uk-ai-health-symposium.splashthat.com/) @ Hotel London Tower Bridge
+* **09/09/2026:** 🎤 Attending [AWS Public Sector AI Symposium London](https://aws.amazon.com/events/public-sector-ai-symposium-london/) for healtcare track
 * **12/07/2026:** ✍️ Reviewer at FrontiersIn for work in field of Sentiment Analysis / IR / Emotion Extraction 
+
+</summary>
+
 * **10/07/2026:** 💼 Joining the *Senior Program Committee* for [ACM-IUI-2027](https://iui.acm.org/2027/) as **Associate Chair (AC)** ✍️
 * **16/06/2026:** 🇬🇧 Switched to Global Talent Visa UK
 * **28/05/2026:** 🇬🇧 [RaENG](https://raeng.org.uk/) advises the Home Office for endorsing on Global Talent route (Exceptional Promise)
 * **20/05/2026:** ✍️ Reviewer at [CIKM-2026](https://cikm2026.diag.uniroma1.it/) short-paper and demo track
-
-</summary>
-
 * **18/05/2026:** 🎽 Running [May 5](https://pooleac.co.uk/club-events/may-5/) @ Poole Athletics Club for the second time!
 * **16/03/2026:** 🧑‍💻 Our [Clinical Reasoning Workflow](https://github.com/nicolay-r/ArchEHR-QA-2026-Task-4-MedEvi-NS) took 10th position @ [ArchEHR-2026](https://www.codabench.org/competitions/13526/) / [LREC-2026](https://www.elra.info/lrec2026/)
 * **11/03/2026:** ✍️ Reviewer at [Dialogue-2026](https://dialogue-conf.org/dialogue-2026-information/)
